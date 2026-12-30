@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Generated renders (rebuild with resonator-test/render.py)
+resonator-test/renders*/
+
+# Test recordings: sources and licences are in test-audio/MANIFEST.md
+test-audio/**/*.mp3
+test-audio/**/*.wav
